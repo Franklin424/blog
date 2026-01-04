@@ -1,0 +1,14 @@
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\bin\Debug\net8.0\BlogAPI.Core.deps.json
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\bin\Debug\net8.0\BlogAPI.Core.runtimeconfig.json
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\bin\Debug\net8.0\BlogAPI.Core.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\bin\Debug\net8.0\BlogAPI.Core.pdb
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.AssemblyInfo.cs
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\refint\BlogAPI.Core.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.pdb
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\BlogAPI.Core.genruntimeconfig.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Core\obj\Debug\net8.0\ref\BlogAPI.Core.dll

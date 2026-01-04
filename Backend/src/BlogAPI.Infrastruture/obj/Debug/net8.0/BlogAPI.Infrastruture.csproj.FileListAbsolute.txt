@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Infrastruture.deps.json
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Infrastruture.runtimeconfig.json
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Infrastruture.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Infrastruture.pdb
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Core.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\bin\Debug\net8.0\BlogAPI.Core.pdb
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.AssemblyInfo.cs
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI..D9660286.Up2Date
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\refint\BlogAPI.Infrastruture.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.pdb
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.genruntimeconfig.cache
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\ref\BlogAPI.Infrastruture.dll
