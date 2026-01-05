@@ -17,3 +17,4 @@ C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Services\obj\Debug\net8.0\re
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Services\obj\Debug\net8.0\BlogAPI.Services.pdb
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Services\obj\Debug\net8.0\BlogAPI.Services.genruntimeconfig.cache
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Services\obj\Debug\net8.0\ref\BlogAPI.Services.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Services\obj\Debug\net8.0\BlogAPI.Services.sourcelink.json

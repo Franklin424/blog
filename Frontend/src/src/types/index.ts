@@ -1,4 +1,4 @@
-import { Icons } from "@/components/ui/utilities/icons";
+import { Icons } from "@/src/components/ui/utilities/icons";
 
 export interface NavItem {
   title: string;

@@ -1,10 +1,10 @@
 'use client';
 
-import type { Option } from '@/types/data-table';
+import type { Option } from '@/src/types/data-table';
 import type { Column } from '@tanstack/react-table';
 import { PlusCircle, XCircle } from 'lucide-react';
 
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import * as React from 'react';
 import { CheckIcon } from '@radix-ui/react-icons';
 import { Popover, PopoverContent, PopoverTrigger } from '../overlays/popover';

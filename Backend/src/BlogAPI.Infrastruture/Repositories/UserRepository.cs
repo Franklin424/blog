@@ -1,7 +1,8 @@
-using Microsoft.Extensions.Logging;
 using BlogAPI.Core.Entities;
+using BlogAPI.Infrastructure.GenericRepository;
 using BlogAPI.Infrastruture.Data;
 using BlogAPI.Infrastruture.GenericRepository;
+using Microsoft.Extensions.Logging;
 
 namespace BlogAPI.Infrastruture.Repositories
 {

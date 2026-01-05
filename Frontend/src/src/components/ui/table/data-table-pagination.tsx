@@ -1,7 +1,7 @@
 import type { Table } from '@tanstack/react-table';
 import { ChevronsLeft, ChevronsRight } from 'lucide-react';
 
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import { ChevronLeftIcon, ChevronRightIcon } from '@radix-ui/react-icons';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../form-elements/select';
 import { Button } from '../form-elements/button';

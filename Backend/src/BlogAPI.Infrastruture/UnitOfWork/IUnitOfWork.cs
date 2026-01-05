@@ -1,4 +1,4 @@
-﻿using BlogAPI.Infrastruture.Repositories;
+﻿using BlogAPI.Infrastructure.GenericRepository;
 
 namespace BlogAPI.Infrastruture.UnitOfWork
 {

@@ -3,8 +3,8 @@
 import type { Table } from '@tanstack/react-table';
 import * as React from 'react';
 
-import { DataTableViewOptions } from '@/components/ui/table/data-table-view-options';
-import { cn } from '@/lib/utils';
+import { DataTableViewOptions } from '@/src/components/ui/table/data-table-view-options';
+import { cn } from '@/src/lib/utils';
 
 interface DataTableToolbarProps<TData> extends React.ComponentProps<'div'> {
   table: Table<TData>;

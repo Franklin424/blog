@@ -1,13 +1,13 @@
 'use client';
-import { AlertModal } from '@/components/modal/alert-modal';
-import { Button } from '@/components/ui/form-elements/button';
+import { AlertModal } from '@/src/components/modal/alert-modal';
+import { Button } from '@/src/components/ui/form-elements/button';
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuLabel,
   DropdownMenuTrigger
-} from  '@/components/ui/navigation/dropdown-menu';
+} from  '@/src/components/ui/navigation/dropdown-menu';
 
 import { IconEdit, IconDotsVertical, IconTrash } from '@tabler/icons-react';
 import { useRouter } from 'next/navigation';

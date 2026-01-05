@@ -1,7 +1,7 @@
 import { type Table as TanstackTable, flexRender } from '@tanstack/react-table';
 import type * as React from 'react';
 
-import { DataTablePagination } from '@/components/ui/table/data-table-pagination';
+import { DataTablePagination } from '@/src/components/ui/table/data-table-pagination';
 import { ScrollArea, ScrollBar } from '../utilities/scroll-area';
 import {
   Table,
@@ -11,7 +11,7 @@ import {
   TableHeader,
   TableRow
 } from '../display/table';
-import { getCommonPinningStyles } from '@/lib/data-table';
+import { getCommonPinningStyles } from '@/src/lib/data-table';
 
 interface DataTableProps<TData> extends React.ComponentProps<'div'> {
   table: TanstackTable<TData>;

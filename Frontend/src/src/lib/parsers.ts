@@ -1,11 +1,8 @@
 import { createParser } from 'nuqs/server';
 import { z } from 'zod';
 
-import type {
-  ExtendedColumnFilter,
-  ExtendedColumnSort
-} from '@/types/data-table';
-import { dataTableConfig } from '@/components/config/data-table';
+import { ExtendedColumnSort, ExtendedColumnFilter } from '../types/data-table';
+import { dataTableConfig } from '../components/config/data-table';
 
 const sortingItemSchema = z.object({
   id: z.string(),

@@ -4,14 +4,14 @@ import * as React from 'react';
 import { Slot } from '@radix-ui/react-slot';
 import { VariantProps, cva } from 'class-variance-authority';
 import { PanelLeftIcon } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import { Skeleton } from '../display/skeleton';
 import { Input } from '../form-elements/input';
 import { SheetContent, Sheet, SheetHeader, SheetTitle, SheetDescription } from '../overlays/sheet';
 import { Tooltip, TooltipProvider, TooltipContent, TooltipTrigger } from '../overlays/tooltip';
 import { Button } from '../form-elements/button';
 import { Separator } from '../display/separator';
-import { useIsMobile } from '@/components/hooks/use-mobile';
+import { useIsMobile } from '@/src/components/hooks/use-mobile';
 
 const SIDEBAR_COOKIE_NAME = 'sidebar_state';
 const SIDEBAR_COOKIE_MAX_AGE = 60 * 60 * 24 * 7;

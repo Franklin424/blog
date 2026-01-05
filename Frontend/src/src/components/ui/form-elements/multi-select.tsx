@@ -7,7 +7,7 @@ import {
     XIcon,
 } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "@/src/lib/utils";
 import { Popover, PopoverContent, PopoverTrigger } from "../overlays/popover";
 import { Badge } from "../display/badge";
 import { Button } from "./button";

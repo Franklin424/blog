@@ -1,5 +1,5 @@
-import { DataTableConfig } from '@/components/config/data-table';
-import { FilterItemSchema } from '@/lib/parsers';
+import { DataTableConfig } from '@/src/components/config/data-table';
+import { FilterItemSchema } from '@/src/lib/parsers';
 import type { ColumnSort, Row } from '@tanstack/react-table';
 
 // Re-exporting the Option type from the original file

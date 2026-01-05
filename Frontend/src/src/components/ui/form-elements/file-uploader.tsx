@@ -8,8 +8,8 @@ import Dropzone, {
   type FileRejection
 } from 'react-dropzone';
 import { toast } from 'sonner';
-import { useControllableState } from '@/hooks/use-controllable-state';
-import { cn, formatBytes } from '@/lib/utils';
+import { useControllableState } from '@/src/hooks/use-controllable-state';
+import { cn, formatBytes } from '@/src/lib/utils';
 import { ScrollArea } from '../utilities/scroll-area';
 import { Progress } from '../display/progress';
 import { Button } from './button';

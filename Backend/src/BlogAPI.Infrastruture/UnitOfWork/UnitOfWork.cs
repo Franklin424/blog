@@ -1,6 +1,6 @@
-﻿using BlogAPI.Infrastruture.Data;
+﻿using BlogAPI.Infrastructure.GenericRepository;
+using BlogAPI.Infrastruture.Data;
 using BlogAPI.Infrastruture.Repositories;
-using Microsoft.EntityFrameworkCore.Storage;
 using Microsoft.Extensions.Logging;
 
 namespace BlogAPI.Infrastruture.UnitOfWork

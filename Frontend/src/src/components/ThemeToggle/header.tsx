@@ -1,6 +1,4 @@
-import React from 'react';
 import { Separator } from '../ui/display/separator';
-import SearchInput from '../ui/form-elements/search-input';
 import { Breadcrumbs } from '../ui/navigation/breadcrumbs';
 import { SidebarTrigger } from '../ui/navigation/sidebar';
 import { ThemeSelector } from '../ui/utilities/theme-selector';
@@ -17,9 +15,6 @@ export default function Header() {
       </div>
 
       <div className='flex items-center gap-2 px-4'>
-        <div className='hidden md:flex'>
-          <SearchInput />
-        </div>
         <UserNav />
         <ModeToggle />
         <ThemeSelector />

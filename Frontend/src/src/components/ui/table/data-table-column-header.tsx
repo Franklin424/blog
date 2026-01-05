@@ -2,7 +2,7 @@
 
 import type { Column } from '@tanstack/react-table';
 import { EyeOff } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import {
   ChevronDownIcon,
   ChevronUpIcon,

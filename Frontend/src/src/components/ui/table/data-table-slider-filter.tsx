@@ -3,7 +3,7 @@
 import type { Column, ColumnMeta } from '@tanstack/react-table';
 import * as React from 'react';
 
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import { PlusCircle, XCircle } from 'lucide-react';
 import { Popover, PopoverContent, PopoverTrigger } from '../overlays/popover';
 import { Button } from '../form-elements/button';

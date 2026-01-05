@@ -1,6 +1,6 @@
 'use client';
 
-import { formatDate } from '@/lib/format';
+import { formatDate } from '@/src/lib/format';
 import type { Column } from '@tanstack/react-table';
 import * as React from 'react';
 import type { DateRange } from 'react-day-picker';

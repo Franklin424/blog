@@ -18,17 +18,42 @@ namespace BlogAPI.Services.UserService
             _logger = logger;
         }
 
+        public async Task<(bool, string, int, object)> CountUserAsync()
+        {
+            try
+            {
+                // Récupère le nombre de utilisateurs qui ne sont pas marqués comme supprimés (soft-delete).
+                var nbUser = await _unitOfWork.User.Count();
+
+                // Retourne un tuple de succès avec le nombre de utilisateurs et un statut OK.
+                _logger.LogInformation("CountUserAsync: Le nombre de utilisateurs a été récupéré avec succès.");
+                return (true, "Nombre de utilisateurs récupéré avec succès.", StatusCodes.Status200OK, nbUser);
+            }
+            catch (Exception ex)
+            {
+                // Récupère le message de l'exception interne s'il existe, sinon le message de l'exception principale.
+                var innerExceptionMessage = ex.InnerException != null ? ex.InnerException.Message : ex.Message;
+
+                // Enregistre une erreur critique, incluant l'exception, pour toute erreur inattendue lors du comptage des utilisateurs.
+                _logger.LogError(ex, $"CountUserAsync: Une erreur inattendue est survenue lors du comptage des utilisateurs : {innerExceptionMessage}.");
+
+                // Retourne un tuple indiquant l'échec, un message d'erreur générique et un statut 500 Internal Server Error.
+                return (false, "Une erreur inattendue est survenue lors du comptage des utilisateurs. Veuillez réessayer plus tard.", StatusCodes.Status500InternalServerError, null);
+            }
+        }
+
         public async Task<(bool IsSuccess, string Message, int StatusCode, object? Data)> GetAllUsersAsync()
         {
             try
             {
                 var users = _unitOfWork.User.GetAll().ToList();
-                var userDTOs = users.Select(u => new UpdateUserDTO 
+                var userDTOs = users.Select(u => new User
                 {
-                    Id = u.Id.ToString(),
+                    Id = u.Id,
                     Nom = u.Nom,
                     Email = u.Email,
-                    // MotDePasse should not be exposed
+                    AddedDate = u.AddedDate,
+                    ModifiedDate = u.ModifiedDate
                 }).ToList();
 
                 _logger.LogInformation("Successfully retrieved all users.");
@@ -52,12 +77,13 @@ namespace BlogAPI.Services.UserService
                     return (false, "User not found.", StatusCodes.Status404NotFound, null);
                 }
 
-                var userDTO = new UpdateUserDTO
+                var userDTO = new User
                 {
-                    Id = user.Id.ToString(),
+                    Id = user.Id,
                     Nom = user.Nom,
                     Email = user.Email,
-                    // MotDePasse should not be exposed
+                    AddedDate = user.AddedDate,
+                    ModifiedDate = user.ModifiedDate
                 };
 
                 _logger.LogInformation($"Successfully retrieved user with ID {id}.");

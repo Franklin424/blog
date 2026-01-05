@@ -2,7 +2,7 @@
 
 import { Fragment } from 'react';
 import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbSeparator, BreadcrumbPage } from './breadcrumb';
-import { useBreadcrumbs } from '@/components/hooks/use-breadcrumbs';
+import { useBreadcrumbs } from '@/src/components/hooks/use-breadcrumbs';
 import { Dot } from 'lucide-react';
 
 export function Breadcrumbs() {

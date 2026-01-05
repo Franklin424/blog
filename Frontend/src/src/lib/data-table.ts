@@ -1,9 +1,9 @@
-import { dataTableConfig } from '@/components/config/data-table';
+import { dataTableConfig } from '@/src/components/config/data-table';
 import type {
   ExtendedColumnFilter,
   FilterOperator,
   FilterVariant
-} from '@/types/data-table';
+} from '@/src/types/data-table';
 import type { Column } from '@tanstack/react-table';
 
 export function getCommonPinningStyles<TData>({

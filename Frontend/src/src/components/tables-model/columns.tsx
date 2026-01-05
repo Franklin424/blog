@@ -1,6 +1,6 @@
 'use client';
-import { Badge } from '@/components/ui/display/badge';
-import { DataTableColumnHeader } from '@/components/ui/table/data-table-column-header';
+import { Badge } from '@/src/components/ui/display/badge';
+import { DataTableColumnHeader } from '@/src/components/ui/table/data-table-column-header';
 import { Column, ColumnDef } from '@tanstack/react-table';
 import { CheckCircle2, Text, XCircle } from 'lucide-react';
 

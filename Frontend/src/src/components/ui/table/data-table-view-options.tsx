@@ -1,7 +1,7 @@
 import type { Table, ColumnMeta } from '@tanstack/react-table';
 import { Settings2 } from 'lucide-react';
 
-import { cn } from '@/lib/utils';
+import { cn } from '@/src/lib/utils';
 import * as React from 'react';
 import { CheckIcon, CaretSortIcon } from '@radix-ui/react-icons';
 import {

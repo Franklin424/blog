@@ -3,18 +3,14 @@
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuItem } from '../ui/navigation/dropdown-menu';
 import { UserAvatarProfile } from '../ui/utilities/user-avatar-profile';
 import { Button } from '../ui/form-elements/button';
-import { useUserStore } from '@/features/shared/hooks/userStore';
-import authService from '@/features/auth/services/auth.services';
 
 export function UserNav() {
-  const { user } = useUserStore();
 
-  if (user) {
     return (
       <DropdownMenu>
         <DropdownMenuTrigger asChild>
           <Button variant='ghost' className='relative h-8 w-8 rounded-full'>
-            <UserAvatarProfile user={user} />
+            <UserAvatarProfile />
           </Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent
@@ -26,10 +22,10 @@ export function UserNav() {
           <DropdownMenuLabel className='font-normal'>
             <div className='flex flex-col space-y-1'>
               <p className='text-sm leading-none font-medium capitalize'>
-                {user.name}
+                John Doe
               </p>
               <p className='text-muted-foreground text-xs leading-none'>
-                {user.email}
+                johndoe@gmail.com
               </p>
             </div>
           </DropdownMenuLabel>
@@ -37,11 +33,10 @@ export function UserNav() {
 
           
 
-          <DropdownMenuItem onClick={async () => await authService.logout()} variant='destructive'>
+          <DropdownMenuItem variant='destructive'>
             Déconnexion
           </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
     );
-  }
 }

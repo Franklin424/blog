@@ -15,3 +15,4 @@ C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.pdb
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.genruntimeconfig.cache
 C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\ref\BlogAPI.Infrastruture.dll
+C:\Users\USER\source\repos\blog\Backend\src\BlogAPI.Infrastruture\obj\Debug\net8.0\BlogAPI.Infrastruture.sourcelink.json
